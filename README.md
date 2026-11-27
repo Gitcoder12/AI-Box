@@ -40,3 +40,9 @@ This section supplements the maintainer-authored README above. The original text
 - Comparing Claude, Gemini, and DeepSeek on the same question
 - Evaluating model answers for accuracy and completeness
 - Preserving separate conversation context for each model
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
