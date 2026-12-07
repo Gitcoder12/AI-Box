@@ -1,4 +1,19 @@
 # AI Box
+
+<!-- BOOK-NAV-START -->
+## Contents
+
+| Chapter | Type |
+|---|---|
+| 01 · [AI-maintained project notes (secondary — 2026-11-13)](#ai-maintained-project-notes-secondary-2026-11-13) | Chapter |
+| 02 · [Engineering Audit & Handover — 2026-11-17](#engineering-audit-handover-2026-11-17) | Chapter |
+| 03 · [Confirmed findings](#confirmed-findings) | Section |
+| 04 · [Next actions](#next-actions) | Section |
+| 05 · [Examples Used](#examples-used) | Chapter |
+<!-- BOOK-NAV-END -->
+
+---
+
 Compare Claude, Gemini & DeepSeek side-by-side in one tab. BYOK, memory per model, zero backend. Single HTML file.
 Live: https://gitcoder12.github.io/AI-Box/
 
@@ -41,8 +56,3 @@ This section supplements the maintainer-authored README above. The original text
 - Evaluating model answers for accuracy and completeness
 - Preserving separate conversation context for each model
 
----
-
-## Repository navigation
-
-[Alphabetical file index](FILE_INDEX.md)
