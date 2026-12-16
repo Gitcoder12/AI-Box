@@ -394,7 +394,7 @@ header {
 
   <!-- KEYS PANEL -->
   <div class="panel" id="keysPanel">
-    <div class="panel-title">// API Keys — stored in localStorage only</div>
+    <div class="panel-title">// API Keys — stored in this tab's session only</div>
     <div class="keys-grid">
       <div class="key-field">
         <div class="key-label"><div class="key-dot" style="background:var(--claude)"></div>Anthropic (Claude)</div>
@@ -543,7 +543,7 @@ const DEBATE_PERSONAS = {
 // ─── INIT ─────────────────────────────────────────────────
 (function init(){
   try {
-    const k = localStorage.getItem('aibox_keys');
+    const k = sessionStorage.getItem('aibox_keys');
     if(k){ state.keys={...state.keys,...JSON.parse(k)};
       ['claude','gemini','deepseek'].forEach(m=>{
         if(state.keys[m]) document.getElementById(`key-${m}`).value=state.keys[m];
@@ -561,7 +561,7 @@ const DEBATE_PERSONAS = {
 // ─── PERSISTENCE ──────────────────────────────────────────
 function saveKeys(){
   ['claude','gemini','deepseek'].forEach(m=>state.keys[m]=document.getElementById(`key-${m}`).value.trim());
-  localStorage.setItem('aibox_keys',JSON.stringify(state.keys));
+  sessionStorage.setItem('aibox_keys',JSON.stringify(state.keys));
 }
 function saveMemory(){
   ['claude','gemini','deepseek'].forEach(m=>state.memory[m]=document.getElementById(`mem-${m}`).value);
