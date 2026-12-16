@@ -23,7 +23,7 @@ This section supplements the maintainer-authored README above. The original text
 
 ### Confirmed findings
 - The single-file browser app calls Anthropic, Google Gemini, and DeepSeek APIs directly from the browser.
-- API keys are saved in browser `localStorage` under `aibox_keys`. They are not encrypted by this application and can be exposed to scripts executing in the same origin or to anyone with access to that browser profile.
+- API keys are stored in tab-scoped `sessionStorage` under `aibox_keys`, so they are cleared when the tab session ends. They are not encrypted and remain readable by scripts executing in the same origin; use scoped keys and avoid shared or untrusted devices.
 - Provider model IDs are hardcoded in the client. Provider API/model changes can break requests until the page is updated.
 - The debate “winner” score is calculated from response length/history size in the inspected client logic; it is not an independent quality or factuality evaluation.
 
